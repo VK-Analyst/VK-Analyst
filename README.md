@@ -84,10 +84,3 @@ Your Next Data Analyst ✨
 <h5>
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&v=true&height=60&duration=5500&lines=Thanks+For+Stopping+By!+✌;+Have+a+Nice+Day!+✨;&color=228B22" />
 </h5>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/VK-Analyst/VK-Analyst/blob/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/VK-Analyst/VK-Analyst/blob/output/github-snake.svg" />
-  <img alt="github-snake" src="https://github.com/VK-Analyst/VK-Analyst/blob/output/github-snake.svg" />
-</picture>
-      
